@@ -24,9 +24,9 @@
       background-color: #000;
       background-position: center center;
       background-repeat: no-repeat;
-      background-size: contain;     /* tam sığar, üst/alttan kırpılmaz */
+      background-size: cover;        /* PC: tam ekranı doldurur, kenar boşluğu olmaz */
     }
-    @media (max-width: 768px) { .bg { background-image: url('mobile.jpg'); } }
+    @media (max-width: 768px) { .bg { background-image: url('mobile.jpg'); background-size: contain; } }
     @media (min-width: 769px) { .bg { background-image: url('desktop.jpg'); } }
   </style>
 </head>
