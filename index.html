@@ -11,18 +11,26 @@
       width: 100%;
       height: 100%;
       background: #000;
-      overflow: hidden;          /* kaydırma / taşma olmasın */
+      overflow: hidden;            /* kaydırma / taşma kesin engelli */
     }
 
-    /* Tam ekranı düzgün kaplayan fotoğraf (background cover = taşma yok) */
-    .bg {
+    /* Tam ekran sahne: taşmayı %100 engellemek için sarmal + kırpma */
+    .stage {
       position: fixed;
-      inset: 0;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;             /* mobil tarayıcı çubukları dahil */
+      overflow: hidden;
       z-index: 0;
+    }
+    .bg {
+      position: absolute;
+      inset: 0;
       background-color: #000;
       background-position: center center;
       background-repeat: no-repeat;
-      background-size: cover;     /* ekranı tam ve orantılı kaplar */
+      background-size: cover;      /* ekranı tam kaplar, taşma yok */
     }
     @media (max-width: 768px) { .bg { background-image: url('mobile.jpg'); } }
     @media (min-width: 769px) { .bg { background-image: url('desktop.jpg'); } }
@@ -35,6 +43,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      overflow: hidden;
       transition: opacity 0.5s ease;
     }
     .loader.hidden {
@@ -42,7 +51,7 @@
       pointer-events: none;
     }
 
-    /* Arka plan: yüklenen fotoğrafın bulanık (frosted) hali + koyu ton */
+    /* Arka plan: fotoğrafın bulanık (frosted) hali + koyu ton */
     .loader-bg {
       position: absolute;
       inset: 0;
@@ -50,7 +59,7 @@
       background-size: cover;
       background-repeat: no-repeat;
       filter: blur(24px);
-      transform: scale(1.12);     /* bulanıklık kenarlarını gizler */
+      transform: scale(1.1);
     }
     .loader-bg::after {
       content: "";
@@ -72,8 +81,8 @@
 
     /* Apple activity indicator: dönen, yuvarlak uçlu beyaz halka */
     .spinner {
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       animation: spin 1s linear infinite;
       transform-origin: center;
     }
@@ -87,7 +96,7 @@
       stroke: #ffffff;
       stroke-width: 3;
       stroke-linecap: round;
-      stroke-dasharray: 78 200;   /* halkayı "kuyruklu" gösterir */
+      stroke-dasharray: 78 200;    /* "kuyruklu" yay */
     }
     @keyframes spin { to { transform: rotate(360deg); } }
 
@@ -95,7 +104,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       font-size: 0.95rem;
       letter-spacing: 0.3px;
-      color: #ebebf5;             /* Apple açık gri/beyaz */
+      color: #ebebf5;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -104,8 +113,8 @@
   </style>
 </head>
 <body>
-  <!-- Arka plan fotoğrafı -->
-  <div class="bg"></div>
+  <!-- Tam ekran arka plan -->
+  <div class="stage"><div class="bg"></div></div>
 
   <!-- Apple tarzı yüklenme ekranı -->
   <div class="loader" id="loader">
@@ -121,15 +130,27 @@
 
   <script>
     const loader = document.getElementById('loader');
-    function hideLoader() { loader.classList.add('hidden'); }
+    let hidden = false;
+    function hideLoader() {
+      if (hidden) return;
+      hidden = true;
+      loader.classList.add('hidden');
+    }
 
-    // Doğru görseli ön-yükle; yüklenince overlay'i kapat
+    // Apple hissi için spinner en az 1 sn görünür kalsın
+    const MIN_VISIBLE = 1000;
+    const start = Date.now();
+    function done() {
+      const wait = Math.max(0, MIN_VISIBLE - (Date.now() - start));
+      setTimeout(hideLoader, wait);
+    }
+
     const isMobile = window.matchMedia('(max-width: 768px)').matches;
     const src = isMobile ? 'mobile.jpg' : 'desktop.jpg';
     const pre = new Image();
-    pre.onload = hideLoader;
-    pre.onerror = hideLoader;     // hata olsa bile takılı kalmasın
-    if (pre.complete) hideLoader();
+    pre.onload = done;
+    pre.onerror = done;            // hata olsa bile takılı kalmasın
+    if (pre.complete) done();      // önbellekten anında yüklendiyse
     pre.src = src;
   </script>
 </body>
