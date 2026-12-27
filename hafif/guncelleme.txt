@@ -1,0 +1,10 @@
+HGzAWptjdJtGhALCnuMXZlKaxE8lH6ntjIA3RUZKEsuFWY7xQkeqGs5vhFfhsEhqF0J9mvY26IcF9jqr+XqhcxEcnmpO5FFT8nb9BRsuo52523cyJu76eoqh4eL0qyu14JC5cYJWKpIz0XJFEjI0VdZ+Cltz0eEVbfIY39h6Zx1PlBsp1EAVpjLF2ovD6qR19UDg91PgYz/iR67hx9Wi2iflQCQbYmKEWHQWWYmQ8DWnEFTC2vnPfqjVzvQIF5okUovBq4i/VbI5Yt5Tr+BERfWE43uGBz9aiT89+S8hgWutkmgJgKCsEcWC2UAKI2Bc83ItgY2KzU1HdMPRAgu6CZoML7JqlsQ4nRfyvBkEXwACpwk7A2ceOk4iIs1zV9k8/4AhqUMQ6kKkK4BmIWEgeIe3LkvuJ0uU7PQm2UZA31dLjgphSyTd2zEueOsvJ8nI1KCCU3z7scRSwKUYP+6BrcqFo1onw7AXVGecoicfK9ywKWJ3sf9wbCChN86zlhlO
+{
+ "bicim": 1,
+ "cihaz": "g2m",
+ "surum": 1,
+ "ad": "1.0",
+ "notlar": [
+  "İlk sürüm."
+ ]
+}
