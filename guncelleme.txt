@@ -1,0 +1,21 @@
+5WDE1arL7qu6i5ViL0AqwbqGbS1ajlE4aR/xiBResRVmpirm4Vkaqp6fGYBGF0jK306no3si8jP489fFV30+BQ==
+{
+ "bicim": 1,
+ "bulten": {
+  "dosya": "d/7ab1c824d2bbbc415b036ad3c47226e2e0ea996283a3ea0db170f57b89d17747.bin",
+  "boy": 7107584,
+  "sha256": "7ab1c824d2bbbc415b036ad3c47226e2e0ea996283a3ea0db170f57b89d17747",
+  "surum": 3
+ },
+ "ek": {
+  "dosya": "d/2099d0421a289b35d28ff887660d71860b184d11a3c84c928e60a70ab36557bb.py",
+  "boy": 15333,
+  "sha256": "2099d0421a289b35d28ff887660d71860b184d11a3c84c928e60a70ab36557bb"
+ },
+ "surum": 3,
+ "yenilik": [
+  "Program artık kendini güncelliyor. Yeni sürüm gelince sorar.",
+  "Oyunun kapanmasına kalan süre ilk ekranda yazıyor.",
+  "İlk ekrandan Güncelleme sayfası açılıyor."
+ ]
+}
