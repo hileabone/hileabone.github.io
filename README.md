@@ -7,6 +7,6 @@ eXtra-Chance'indir.
 
 - `guncelleme.txt`: ilk satırı Ed25519 imzası, kalanı sürüm bilgisi. Kurulu program
   her açılışta bu dosyaya bakar. İmzası ya da dosya özeti tutmayan hiçbir şey kurulmaz.
-- Yedek adres: `https://cdn.jsdelivr.net/gh/hileabone/hileabone.github.io@extra1x2-guncelleme/`
+- Yedek adresler: GitHub API ve jsDelivr kopyası.
 
 Lisans denetimi ve kolon sınırı bu eklerle değişmez.
