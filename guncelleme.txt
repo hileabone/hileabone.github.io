@@ -1,10 +1,10 @@
-5WDE1arL7qu6i5ViL0AqwbqGbS1ajlE4aR/xiBResRVmpirm4Vkaqp6fGYBGF0jK306no3si8jP489fFV30+BQ==
+fbGnCQAaRn5xRsFBQUBz3WcQTBo5zD3AeVKqjYiwmRGdHaW/z7mpfhrVKFl0i6m8699XYvJxfRR3Q+Lr9PfoBw==
 {
  "bicim": 1,
  "bulten": {
-  "dosya": "d/7ab1c824d2bbbc415b036ad3c47226e2e0ea996283a3ea0db170f57b89d17747.bin",
+  "dosya": "d/2fc605b4c0e02079d5224a91f00372571015df665bcdaa07df49bbfb621683a9.bin",
   "boy": 7107584,
-  "sha256": "7ab1c824d2bbbc415b036ad3c47226e2e0ea996283a3ea0db170f57b89d17747",
+  "sha256": "2fc605b4c0e02079d5224a91f00372571015df665bcdaa07df49bbfb621683a9",
   "surum": 3
  },
  "ek": {
