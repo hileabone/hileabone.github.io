@@ -1,21 +1,21 @@
-gdTaC+lpLLSPG7W6SGwOquT020ARvViO58vZTSRYsqw/gDqhics4qjI9cbus9knXogS6eBLpyATnYWMFbSbSAQ==
+hnHc8eOiAZxjtNwDC0pdbRSyuWaQXC4/zdgsL62W3x0mVsHnl+Spgac74J96AOIHEA3fvZhm3whG/MKkUzM2DA==
 {
  "bicim": 1,
  "bulten": {
-  "dosya": "d/bf6a99a9cba5fb53eafcaf961c931df49c336b9677f395407463ba5387fc2836.bin",
-  "boy": 7108608,
-  "sha256": "bf6a99a9cba5fb53eafcaf961c931df49c336b9677f395407463ba5387fc2836",
-  "surum": 3
+  "dosya": "d/c91245a66a4d20b2bf1bcd0864c67beac4a73726f62b60be006b2094cd718aa1.bin",
+  "boy": 7096320,
+  "sha256": "c91245a66a4d20b2bf1bcd0864c67beac4a73726f62b60be006b2094cd718aa1",
+  "surum": 4
  },
  "ek": {
-  "dosya": "d/2099d0421a289b35d28ff887660d71860b184d11a3c84c928e60a70ab36557bb.py",
-  "boy": 15333,
-  "sha256": "2099d0421a289b35d28ff887660d71860b184d11a3c84c928e60a70ab36557bb"
+  "dosya": "d/d8015927ea215a21d9cc9a646839abb729513c718168d69a02c9f6a9e72a4780.py",
+  "boy": 16446,
+  "sha256": "d8015927ea215a21d9cc9a646839abb729513c718168d69a02c9f6a9e72a4780"
  },
- "surum": 3,
+ "surum": 4,
  "yenilik": [
-  "Program artık kendini güncelliyor. Yeni sürüm gelince sorar.",
-  "Oyunun kapanmasına kalan süre ilk ekranda yazıyor.",
-  "İlk ekrandan Güncelleme sayfası açılıyor."
+  "Güncelleme gelince artık sormuyor, program kendini yenileyip açılıyor.",
+  "O sırada kupon dolduruyorsan dokunmuyor, yenisi sonraki açılışta geliyor.",
+  "Elle paket indirme kalktı. Senin bir dosya ekleyip değiştirmen gerekmiyor."
  ]
 }
