@@ -1,4 +1,4 @@
-hnHc8eOiAZxjtNwDC0pdbRSyuWaQXC4/zdgsL62W3x0mVsHnl+Spgac74J96AOIHEA3fvZhm3whG/MKkUzM2DA==
+6qFF1RJTE9fEVk6yCkgpA6CsKUWyQz7+ns7tGc+RzKUdvJzZwRW4LdLYzqzTEdR+SRS8HZSz7lwPP6b1qF0SCA==
 {
  "bicim": 1,
  "bulten": {
@@ -8,14 +8,13 @@ hnHc8eOiAZxjtNwDC0pdbRSyuWaQXC4/zdgsL62W3x0mVsHnl+Spgac74J96AOIHEA3fvZhm3whG/MKk
   "surum": 4
  },
  "ek": {
-  "dosya": "d/d8015927ea215a21d9cc9a646839abb729513c718168d69a02c9f6a9e72a4780.py",
-  "boy": 16446,
-  "sha256": "d8015927ea215a21d9cc9a646839abb729513c718168d69a02c9f6a9e72a4780"
+  "dosya": "d/c65bf36fab6e55776ac9a655a86424c0016abb672fd1376fe6a4086062dd7dcf.py",
+  "boy": 22111,
+  "sha256": "c65bf36fab6e55776ac9a655a86424c0016abb672fd1376fe6a4086062dd7dcf"
  },
- "surum": 4,
+ "surum": 5,
  "yenilik": [
-  "Güncelleme gelince artık sormuyor, program kendini yenileyip açılıyor.",
-  "O sırada kupon dolduruyorsan dokunmuyor, yenisi sonraki açılışta geliyor.",
-  "Elle paket indirme kalktı. Senin bir dosya ekleyip değiştirmen gerekmiyor."
+  "Kaydettiğin kuponlar artık kendiliğinden kontrol ediliyor. Hangi işaretlerin tuttuğu ilk ekrandaki Kuponlarım kutusunda yazıyor.",
+  "Kutudaki bir kupona basınca sonuçları ve ikramiyeleriyle açılıyor."
  ]
 }
